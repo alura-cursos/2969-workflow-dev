@@ -1,12 +1,12 @@
 import Evento from '../models/evento.js';
 
 class EventosController {
-  static listarEventos = async (req, res) => {
+  static listarEvento = async (req, res) => {
     try {
-      const resultado = await Evento.pegarEventos();
+      const resultado = await Evento.pegaEventos();
       return res.status(200).json(resultado);
-    } catch (err) {
-      return res.status(500).json(err.message);
+    } catch (error) {
+      return res.status(500).json(error.message);
     }
   };
 }
